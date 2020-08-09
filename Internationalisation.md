@@ -100,3 +100,4 @@ Note:
 - `make update-translation-strings` is non-destructive. That is, you can safely run it as many times as you like, new strings will be added to it, deprecated strings will be left in place and already translated strings will remain translated.
 - `make test-translations` (or `make docker-test-translations`) can be used to know how much-untranslated strings.
 - These commands are tested in Ubuntu only.
+- This Wiki is adapted from [InaSAFE wiki](https://github.com/inasafe/inasafe/wiki/Internationalisation)
