@@ -18,9 +18,9 @@ You can also use this docker image: [Docker Translation](https://hub.docker.com/
    self.tr("layer {layername} already exists and overwrite is {overwrite}").format(
        layername=layername, overwrite=overwrite)
    ```
-   Make sure that the `format` is outside `self.tr` function.
+   Make sure that the `format` is outside the `self.tr` function.
 * String that comes from `.ui` file from Qt Designer should be marked as translatable.
-* Avoid putting the long string in the .ui file since it will put HTML tag around it, and more difficult to translate.
+* Avoid putting the long string in the .ui file since it will put an HTML tag around it, and more difficult to translate.
 
 
 ### Translation Workflow
@@ -58,7 +58,7 @@ Currently, Kadas Routing Plugin only has one resource under the i18n directory. 
 
 ### Transifex project
 
-The Kadas Routing Plugin translation is available on [Kadas Routing Plugin Project](https://www.transifex.com/ismailsunni/kadas-routing-plugin/dashboard/). To add a translation, one needs to be a translator of the project and a transifex account (free). Please contact the admin to know how to do it.
+The Kadas Routing Plugin translation is available on [Kadas Routing Plugin Project](https://www.transifex.com/camptocamp/kadas-routing-plugin/). To add a translation, one needs to be a translator of the project and a transifex account (free). Please contact the admin to know how to do it.
 
 ### Pulling and pushing changes from transifex
 
